@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>travelguide</title>
+    <!-- BOOTSTRAP CDN LINK -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- css -->
+     <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container-fluid m-0">
+        <header class="position-relative">
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-dark bg-transparent position-absolute top-0 start-0 w-100">
+                <div class="container">
+                    <a  class="navbar-brand text-black" href="#"><span style="color: orange; font-size: 70px;">Travel</span>
+                        <span style="color: white;">Guide</span></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Packages
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Action</a></li>
+                                    <li><a class="dropdown-item" href="#">Another action</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                </ul>
+                            </li>
+        
+                            <li class="nav-item"><a class="nav-link" href="#">Transport</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Hotels</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Blogs</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <section class="hero">
+        
+                <div class="row">
+                    <div class="col-2"></div>
+                    <div class="col-4"></div>
+                    <div class="col-4 text-center">
+                        <h1 style="font-size: 70px; margin-top: 200px; color: aliceblue; margin-left: 100px;">Travel <br> <span style="font-family: Dancing Script;">far enough,</span> <br>You
+                            meet <br> <span style="font-family: Dancing Script;">yourself</span></h1>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center align-items-center">
+                    <button data-bs-toggle="modal" data-bs-target="#exampleModal" class="btn btn-primary">Enquire</button>
+                    <!-- Modal -->
+                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <form>
+                                        <div class="mb-3">
+                                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                                            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                                            <input type="password" class="form-control" id="exampleInputPassword1">
+                                        </div>
+                                        <div class="mb-3 form-check">
+                                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">Submit</button>
+                                        </form>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                    <button type="button" class="btn btn-primary">Save changes</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        
+            </section>
+        </header>
+         <!-- packages -->
+        <div class="packages text-center mt-5">
+            <div class="pckhead">
+                <h3>Honeymoon Packages</h3>
+            </div>
+            <div class="pckgbody mt-5">
+                <div style="width: 250px; height: 450px;" class="card d-inline-block ms-4" style="width: 18rem;">
+                    <img src="./images/manali.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Manali Honeymoon <br> Package</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                            content.</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                <div style="width: 250px; height: 450px;" class="card d-inline-block ms-4" style="width: 18rem;">
+                    <img src="./images/maldeives.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Maldeives Honeymoon <br> Package</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                            content.</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                <div style="width: 250px; height: 450px;" class="card d-inline-block ms-4" style="width: 18rem;">
+                    <img src="./images/goa.jpeg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Goa Honeymoon <br> Package</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                            content.</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                <div style="width: 250px; height: 450px;" class="card d-inline-block ms-4" style="width: 18rem;">
+                    <img src="./images/kerala.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Kerala Honeymoon <br> Package</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+                            content.</p>
+                        <a href="#" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+                    <div class="text-center mt-5"><a href="#" class="btn btn-primary rounded-5">More Packages</a></div>
+            </div>
+         </div>
+        <!-- courasel -->
+         <div class="couraselhead text-center mt-5"> <h3> Special Kerala Festival Tours </h3></div>
+         <div id="carouselExampleCaptions" class="carousel slide mt-5">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./images/photo-1691075209051-00bf980a8a05.jpeg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1>Kathakali</h1>
+                        <p>Some representative placeholder content for the first slide.</p>
+                        <div class="text-center mt-5"><a href="#" class="btn btn-primary rounded-5">More Details</a></div>
+
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/Boat Race - Kerala.jpeg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1>Kerala Boat Race</h1>
+                        <p>Some representative placeholder content for the second slide.</p>
+                        <div class="text-center mt-5"><a href="#" class="btn btn-primary rounded-5">More Details</a></div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/Kerala_thrissur pooram.jpeg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1>Thrissur Pooram</h1>
+                        <p>Some representative placeholder content for the third slide.</p>
+                        <div class="text-center mt-5"><a href="#" class="btn btn-primary rounded-5">More Details</a></div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+            <div style="justify-content: center;align-items: center;" class="row">
+                <div class="col">
+                    <iframe class="ms-5 mt-5" width="560" height="315" src="https://www.youtube.com/embed/GBbcYtkqVKQ?si=CGFQAGJ4_2D4O--l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="col">
+                    <img class="w-75 ms-5 mt-5" src="./images/keralacover-1.jpg" alt="">
+                </div>
+            </div>
+        </div> <br> <br>
+        <!-- north indian tours -->
+         <div class="tours text-center mt-5"> <h3>North Indian Tours </h3></div> <br>
+            <div>
+                <div style="justify-content: center;align-items: center;" class="row">
+                <div class="col-3">
+                    <div id="card" class="card d-inline-block mt-5 ms-5" style="width: 18rem;">
+                    <img src="./images/him.jpg" class="card-img-top" alt="...">
+                    <div class="tour-info position-absolute top-50 start-50 translate-middle text-center text-white">
+                        <h5>Jaipur</h5>
+                        <p>Rs. 5,000</p>
+                        <button class="btn btn-danger btn-sm">Book</button>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div id="card" class="card d-inline-block mt-5 ms-5" style="width: 18rem;">
+                    <img src="./images/Jaipur.jpg" class="card-img-top" alt="...">
+                    <div class="tour-info position-absolute top-50 start-50 translate-middle text-center text-white">
+                        <h5>Rajasthan</h5>
+                        <p>Rs. 8,000</p>
+                        <button class="btn btn-danger btn-sm">Book</button>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div id="card" class="card d-inline-block mt-5 ms-5" style="width: 18rem;">
+                    <img src="./images/tag.jpg" class="card-img-top" alt="...">
+                    <div class="tour-info position-absolute top-50 start-50 translate-middle text-center text-white">
+                        <h5>Tajmahal</h5>
+                        <p>Rs. 10,000</p>
+                        <button class="btn btn-danger btn-sm">Book</button>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div id="card" class="card d-inline-block mt-5 ms-5" style="width: 18rem;">
+                    <img src="./images/w.jpg" class="card-img-top" alt="...">
+                    <div class="tour-info position-absolute top-50 start-50 translate-middle text-center text-white">
+                        <h5>Utharakand</h5>
+                        <p>Rs. 5000</p>
+                        <button class="btn btn-danger btn-sm">Book</button>
+                    </div>
+                    </div>
+                </div>
+            </div> 
+            </div>
+         </div><br>
+         <!-- premiumfeatures -->
+         <div class="couraselhead text-center mt-5"> <h3> Our Premium Features </h3> <h6 style="color: red; font-family:cursive;">We will make your dreams come true</h6> <br> <br>
+            <div class="ftrbody">
+                <div class="ftr">
+                    <img style="width: 95%; margin-top: 10px;margin-bottom: 15px;" src="./images/10868.jpg" alt="">
+                    <p>BIKE SERVICE</p>
+                </div>
+                <div class="ftr">
+                    <img style="width: 75%; margin-top: 10px;" src="./images/4118011.jpg" alt="">
+                    <p>TOUR GUIDE</p>
+                </div>
+                <div class="ftr">
+                    <img style="width: 75%; margin-top: 10px;" src="./images/5138237.jpg" alt="">
+                    <p>CUSTOMER SUPPORT</p>
+                </div>
+                <div class="ftr">
+                    <img style="width: 75%; margin-top: 10px; margin-left: 5PX;" src="./images/7uu5_kwv6_211228.jpg" alt="">
+                    <p>CAMPFIRE</p>
+                </div>
+            </div>
+        </div>
+        <!-- customer love -->
+         <div class="customerlove text-center mt-5">
+            <div class="csthead">
+                <h3 style="color: blue; font-family:cursive;">Our customers love</h3>
+            </div>
+            <div class="cstbody mt-5">
+                <div style="width: 250px; height: 230px;" class="card d-inline-block " style="width: 18rem;">
+                    <img class="w-50" src="./images/couple.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Mickey and Minnie</h5>
+                        <p class="card-text">Wonderfull Experience and also budget friendly</p>
+                    </div>
+                </div>
+                <div style="width: 250px; height: 230px;" class="card d-inline-block ms-4" style="width: 18rem;">
+                    <img class="w-50" src="./images/couple.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Bonnie and Clyde</h5>
+                        <p class="card-text">Wonderfull Experience and also budget friendly</p>
+                    </div>
+                </div>
+                <div style="width: 250px; height: 230px;" class="card d-inline-block ms-4" style="width: 18rem;">
+                    <img class="w-50" src="./images/couple.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Ross and Rachel</h5>
+                        <p class="card-text">Wonderfull Experience and also budget friendly</p>
+                    </div>
+                </div>
+            </div>
+         </div> <br><br>
+         <!-- footer -->
+          <div id="footer">
+            <div class="ftrhead mt-5">Company <br>
+            
+                <div class="row">
+                    <div class="col-6"><span id="ftr">
+                    About Us <br>
+                    Career <br>
+                    Blog <br>
+                    YT Featured Video <br>
+                    Contact Us
+                </span></div>
+                    <div class="col-6">
+                           <img style="width: 50%; margin-left: 750px; margin-top: -15px;" src="./images/5138237-removebg-preview.png" alt="">
+                    </div>
+                </div>
+        <div id="cprt">Copyright © 2025 . travelguide.com. All Rights Reserved</div>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</html>
